@@ -57,7 +57,7 @@ jobs:
         with:
           terraform_version: "1.17.2"
           terraform_wrapper: false
-      - uses: aws-actions/configure-aws-credentials@cbe3b392738ccf3f987d68400dafcf4b0624a56c # v6.2.4
+      - uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
         with:
           role-to-assume: ${{ inputs.apply && vars.AWS_DEPLOY_ROLE_ARN || vars.AWS_PLAN_ROLE_ARN }}
           role-session-name: gha-${{ inputs.environment }}-${{ github.run_id }}
